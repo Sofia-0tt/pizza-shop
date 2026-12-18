@@ -1,0 +1,25 @@
+{
+    "name": "sofia/pizza-shop",
+    "description": "pizza shop project",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Sofia\\PizzaShop\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "sofia",
+            "email": "sofia_kor@icloud.com"
+        }
+    ],
+    "require": {
+        "sofia/pizza-library": "@dev"
+    },
+    "repositories": [{
+        "name": "local",
+        "type": "path",
+        "url": "../pizza-library"
+    }]
+}

@@ -1,0 +1,53 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "3da965aac3fd226f4dec083779b5dcbd",
+    "packages": [
+        {
+            "name": "sofia/pizza-library",
+            "version": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../pizza-library",
+                "reference": "ca76f2ed6e0ed3e28c551b600f0fc4aa0f87d0ef"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^2.4",
+                "squizlabs/php_codesniffer": "^4.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Sofia\\PizzaLibrary\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "sofia",
+                    "email": "sofia_kor@icloud.com"
+                }
+            ],
+            "description": "pizza store library",
+            "transport-options": {
+                "relative": true
+            }
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {
+        "sofia/pizza-library": 20
+    },
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
+}

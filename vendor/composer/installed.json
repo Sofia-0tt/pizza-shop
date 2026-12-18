@@ -1,0 +1,41 @@
+{
+    "packages": [
+        {
+            "name": "sofia/pizza-library",
+            "version": "dev-main",
+            "version_normalized": "dev-main",
+            "dist": {
+                "type": "path",
+                "url": "../pizza-library",
+                "reference": "ca76f2ed6e0ed3e28c551b600f0fc4aa0f87d0ef"
+            },
+            "require-dev": {
+                "phpstan/phpstan": "^2.4",
+                "squizlabs/php_codesniffer": "^4.0"
+            },
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "Sofia\\PizzaLibrary\\": "src/"
+                }
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "sofia",
+                    "email": "sofia_kor@icloud.com"
+                }
+            ],
+            "description": "pizza store library",
+            "transport-options": {
+                "relative": true
+            },
+            "install-path": "../sofia/pizza-library"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}
